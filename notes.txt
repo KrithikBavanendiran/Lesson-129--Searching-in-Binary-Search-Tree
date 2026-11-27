@@ -1,0 +1,16 @@
+   An example of a BST: finding 50
+              40
+            /    \
+           20     60
+        /   \     /   \
+       10   30   50   70
+    
+first we have to check middle
+the middle is 40
+since 50 is greater than 40 we have to move onto the right 
+discard the numbers 10,20,30,40 because they are on the left and smaller than 50
+now we move onto the next subtree where the new middle is 60
+becuase 60 is greater than 50 we discard the right side, so 60,70
+this leaves us with one value 50
+so we check is 50==50
+it istherefore we have found 50 using search operation in BST
